@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- MAIN APP THEME (DARK) -->
+    <style name="Theme.Clone_Bookmark_app"
+        parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <!-- SPLASH THEME (DARK) -->
+    <style name="Theme.Clone_Bookmark_app.Splash"
+        parent="Theme.SplashScreen">
+
+        <item name="windowSplashScreenBackground">@color/splash_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo</item>
+        <item name="postSplashScreenTheme">
+            @style/Theme.Clone_Bookmark_app
+        </item>
+
+    </style>
+
+</resources>
+
